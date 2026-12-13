@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://3tq5t4orsk2a"
+path="res://.godot/imported/walk on wood.ogg-2f4da340abe1f2007ff19946d43af29c.oggvorbisstr"
+
+[deps]
+
+source_file="res://art/sfx/walk on wood.ogg"
+dest_files=["res://.godot/imported/walk on wood.ogg-2f4da340abe1f2007ff19946d43af29c.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
